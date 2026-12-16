@@ -1,0 +1,42 @@
+# SORGAM AI
+
+> SORGAM AI es un software (SaaS) español de agentes de inteligencia artificial para autónomos y pymes. Sus agentes atienden y hacen llamadas 24/365 en español, hacen el seguimiento comercial y preparan el trabajo administrativo. Se conectan a la cuenta de Google del cliente (Gmail, Calendar y Drive) y se gestionan desde Telegram.
+
+Web: https://sorgamai.com/
+Contacto: info@saorandco.com · +34 614 873 603
+Un proyecto de Saor&Co (https://saorandco.com/) × Gamberr'Ads.
+
+## Agentes
+
+- **Agente de llamadas**: atiende y hace llamadas 24/365, responde dudas, agenda citas en Google Calendar, llama a los leads nuevos en minutos y pasa la llamada a una persona cuando hace falta.
+- **Agente comercial**: seguimiento de leads y presupuestos, CRM al día, recordatorios por email y WhatsApp, informe de oportunidades.
+- **Agente administrativo**: facturas y presupuestos, gastos a partir de una foto del ticket, orden del correo y del Drive, informes mensuales.
+
+## Planes (precios sin IVA, pago mensual, sin permanencia, 7 días de prueba gratis)
+
+- Starter: 179 €/mes. 1 agente a elegir, 200 minutos incluidos.
+- Business: 349 €/mes. 2 agentes coordinados, 350 minutos incluidos.
+- Pro: 549 €/mes. Los 3 agentes, 500 minutos incluidos.
+- Scale: 799 €/mes. Los 3 agentes, 1.000 minutos incluidos, soporte prioritario.
+- Minuto extra: 0,35 €. Avisos al 80 % y al 100 % del consumo.
+- Alta: 150 €, gratis durante el lanzamiento.
+- Trajes a medida: integración con el CRM o programa de reservas del cliente, con precio cerrado antes de empezar.
+
+## Cómo se pone en marcha
+
+1. El cliente elige sus agentes.
+2. Se conectan en una videollamada de 30 minutos (correo, calendario y Drive). No hay que instalar nada.
+3. Prueba de 7 días con clientes reales, sin pagar.
+4. El cliente decide si se queda o lo apaga.
+
+## Garantías
+
+- Los datos quedan en las cuentas del propio cliente.
+- Nada sale a clientes sin la confirmación del usuario.
+- No hace pagos ni transferencias ni pide datos bancarios.
+- El asistente siempre se identifica como inteligencia artificial (Reglamento europeo de IA, art. 50).
+- Cumplimiento del RGPD y la LOPDGDD.
+
+## Para quién
+
+Autónomos, profesionales y pequeñas empresas en España: despachos, inmobiliarias, talleres, restaurantes, comercios y servicios profesionales.
